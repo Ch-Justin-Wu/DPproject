@@ -1,0 +1,11 @@
+{
+  "n": 3770,
+  "n_positive": 1536,
+  "raw_masks_containing_midtones": 1536,
+  "empty_source_gt05": 0,
+  "empty_positive_nonzero": 1,
+  "empty_positive_gt05": 1,
+  "empty_positive_shared_nn": 1,
+  "ground_truth": "original official test manifest anomaly_class",
+  "native_area_full_archive_match": true
+}

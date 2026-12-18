@@ -1,0 +1,252 @@
+{
+  "dinomaly/toy": {
+    "nonzero": 0.5404446972405769,
+    "gt05": 0.5370525805740684,
+    "shared_nn": 0.5367221522737295,
+    "formal": [
+      {
+        "model": "dinomaly",
+        "category": "toy",
+        "policy": "nonzero",
+        "n": "3775",
+        "n_anomaly": "2190",
+        "empty": "0",
+        "ap": "0.21926757929206428",
+        "image_auc": "0.8559218126557481",
+        "coverage": "0.6822738624386925",
+        "small_coverage": "0.6103067893246696",
+        "small_n": "550",
+        "small_area_fraction_q25": "0.0005388259887695312",
+        "common_n": "2190",
+        "common_coverage": "0.6822738624386925"
+      },
+      {
+        "model": "dinomaly",
+        "category": "toy",
+        "policy": "gt05",
+        "n": "3775",
+        "n_anomaly": "2190",
+        "empty": "0",
+        "ap": "0.1966255650977137",
+        "image_auc": "0.8559218126557481",
+        "coverage": "0.6931313541148653",
+        "small_coverage": "0.6308391340753994",
+        "small_n": "550",
+        "small_area_fraction_q25": "0.0005388259887695312",
+        "common_n": "2190",
+        "common_coverage": "0.6931313541148653"
+      },
+      {
+        "model": "dinomaly",
+        "category": "toy",
+        "policy": "shared_nn",
+        "n": "3775",
+        "n_anomaly": "2190",
+        "empty": "0",
+        "ap": "0.19639435553182433",
+        "image_auc": "0.8559218126557481",
+        "coverage": "0.6919406215801319",
+        "small_coverage": "0.6276122355048946",
+        "small_n": "550",
+        "small_area_fraction_q25": "0.0005388259887695312",
+        "common_n": "2190",
+        "common_coverage": "0.6919406215801319"
+      }
+    ],
+    "native_ap_crosscheck": {
+      "native_policy": "nonzero",
+      "archive_literal": "0.2193",
+      "archive_value": 0.2193,
+      "study_exact_ap": 0.21926757929206428,
+      "same_ap_definition": true,
+      "delta_percentage_points": -0.0032420707935715276
+    }
+  },
+  "dinomaly/toy_brick": {
+    "nonzero": 0.5549830964859299,
+    "gt05": 0.5504778059725404,
+    "shared_nn": 0.5485371194018512,
+    "formal": [
+      {
+        "model": "dinomaly",
+        "category": "toy_brick",
+        "policy": "nonzero",
+        "n": "3770",
+        "n_anomaly": "1536",
+        "empty": "1",
+        "ap": "0.28941907259677585",
+        "image_auc": "0.7297326124664278",
+        "coverage": "0.49226248954449175",
+        "small_coverage": "0.25100830581695394",
+        "small_n": "383",
+        "small_area_fraction_q25": "0.0006661415100097656",
+        "common_n": "1535",
+        "common_coverage": "0.49226248954449175"
+      },
+      {
+        "model": "dinomaly",
+        "category": "toy_brick",
+        "policy": "gt05",
+        "n": "3770",
+        "n_anomaly": "1536",
+        "empty": "1",
+        "ap": "0.2882067282378514",
+        "image_auc": "0.7297326124664278",
+        "coverage": "0.5052890151931074",
+        "small_coverage": "0.25266951104209523",
+        "small_n": "383",
+        "small_area_fraction_q25": "0.0006661415100097656",
+        "common_n": "1535",
+        "common_coverage": "0.5052890151931074"
+      },
+      {
+        "model": "dinomaly",
+        "category": "toy_brick",
+        "policy": "shared_nn",
+        "n": "3770",
+        "n_anomaly": "1536",
+        "empty": "1",
+        "ap": "0.2879427916932057",
+        "image_auc": "0.7297326124664278",
+        "coverage": "0.5050119776440051",
+        "small_coverage": "0.25205491655116613",
+        "small_n": "383",
+        "small_area_fraction_q25": "0.0006661415100097656",
+        "common_n": "1535",
+        "common_coverage": "0.5050119776440051"
+      }
+    ],
+    "native_ap_crosscheck": {
+      "native_policy": "nonzero",
+      "archive_literal": "0.2894",
+      "archive_value": 0.2894,
+      "study_exact_ap": 0.28941907259677585,
+      "same_ap_definition": true,
+      "delta_percentage_points": 0.0019072596775859818
+    }
+  },
+  "inp/toy": {
+    "nonzero": 0.4909562086473856,
+    "gt05": 0.49101129552682915,
+    "shared_nn": 0.4921733094758534,
+    "formal": [
+      {
+        "model": "inp",
+        "category": "toy",
+        "policy": "nonzero",
+        "n": "3775",
+        "n_anomaly": "2190",
+        "empty": "0",
+        "ap": "0.23844067703985464",
+        "image_auc": "0.8666557192861156",
+        "coverage": "0.6973972676319169",
+        "small_coverage": "0.6424560025148519",
+        "small_n": "550",
+        "small_area_fraction_q25": "0.0005388259887695312",
+        "common_n": "2190",
+        "common_coverage": "0.6973972676319169"
+      },
+      {
+        "model": "inp",
+        "category": "toy",
+        "policy": "gt05",
+        "n": "3775",
+        "n_anomaly": "2190",
+        "empty": "0",
+        "ap": "0.21586941191896683",
+        "image_auc": "0.8666557192861156",
+        "coverage": "0.7070853174825575",
+        "small_coverage": "0.660189250203382",
+        "small_n": "550",
+        "small_area_fraction_q25": "0.0005388259887695312",
+        "common_n": "2190",
+        "common_coverage": "0.7070853174825575"
+      },
+      {
+        "model": "inp",
+        "category": "toy",
+        "policy": "shared_nn",
+        "n": "3775",
+        "n_anomaly": "2190",
+        "empty": "0",
+        "ap": "0.21556792949926748",
+        "image_auc": "0.8666557192861156",
+        "coverage": "0.7057080099952252",
+        "small_coverage": "0.6567798454108178",
+        "small_n": "550",
+        "small_area_fraction_q25": "0.0005388259887695312",
+        "common_n": "2190",
+        "common_coverage": "0.7057080099952252"
+      }
+    ],
+    "native_ap_crosscheck": {
+      "native_policy": "gt05",
+      "archive_literal": "0.21587806090932563",
+      "archive_value": 0.21587806090932563,
+      "study_exact_ap": 0.21586941191896683,
+      "same_ap_definition": false
+    }
+  },
+  "inp/toy_brick": {
+    "nonzero": 0.6047229761302749,
+    "gt05": 0.611756365084595,
+    "shared_nn": 0.6106643126266329,
+    "formal": [
+      {
+        "model": "inp",
+        "category": "toy_brick",
+        "policy": "nonzero",
+        "n": "3770",
+        "n_anomaly": "1536",
+        "empty": "1",
+        "ap": "0.3048948602091824",
+        "image_auc": "0.7300021798530291",
+        "coverage": "0.4890788253726126",
+        "small_coverage": "0.20787746398836807",
+        "small_n": "383",
+        "small_area_fraction_q25": "0.0006661415100097656",
+        "common_n": "1535",
+        "common_coverage": "0.4890788253726126"
+      },
+      {
+        "model": "inp",
+        "category": "toy_brick",
+        "policy": "gt05",
+        "n": "3770",
+        "n_anomaly": "1536",
+        "empty": "1",
+        "ap": "0.3079186280612886",
+        "image_auc": "0.7300021798530291",
+        "coverage": "0.5028884558908702",
+        "small_coverage": "0.20691289333004503",
+        "small_n": "383",
+        "small_area_fraction_q25": "0.0006661415100097656",
+        "common_n": "1535",
+        "common_coverage": "0.5028884558908702"
+      },
+      {
+        "model": "inp",
+        "category": "toy_brick",
+        "policy": "shared_nn",
+        "n": "3770",
+        "n_anomaly": "1536",
+        "empty": "1",
+        "ap": "0.30759162268794316",
+        "image_auc": "0.7300021798530291",
+        "coverage": "0.5023901934280931",
+        "small_coverage": "0.20601912182810753",
+        "small_n": "383",
+        "small_area_fraction_q25": "0.0006661415100097656",
+        "common_n": "1535",
+        "common_coverage": "0.5023901934280931"
+      }
+    ],
+    "native_ap_crosscheck": {
+      "native_policy": "gt05",
+      "archive_literal": "0.3079545293675463",
+      "archive_value": 0.3079545293675463,
+      "study_exact_ap": 0.3079186280612886,
+      "same_ap_definition": false
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "sample_id": "toy_brick/NG/QS/S0061/toy_brick_0061_NG_QS_C3_20230917150102.jpg",
+  "anomaly_class": "QS",
+  "original_gt05_pixels": 450,
+  "original_bbox_xyxy": [
+    250,
+    45,
+    282,
+    60
+  ],
+  "stages": [
+    {
+      "mode": "nn",
+      "resized448_pixels": 84,
+      "cropped392_pixels": 0,
+      "bbox_448_xyxy": [
+        109,
+        20,
+        123,
+        26
+      ]
+    },
+    {
+      "mode": "bilinear_nonzero",
+      "resized448_pixels": 122,
+      "cropped392_pixels": 0,
+      "bbox_448_xyxy": [
+        108,
+        19,
+        124,
+        26
+      ]
+    },
+    {
+      "mode": "bilinear_gt05",
+      "resized448_pixels": 83,
+      "cropped392_pixels": 0,
+      "bbox_448_xyxy": [
+        110,
+        20,
+        123,
+        26
+      ]
+    }
+  ]
+}

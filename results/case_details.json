@@ -1,0 +1,60 @@
+[
+  {
+    "sample_id": "toy/NG/HS/S0015/toy_0015_NG_HS_C4_20230928092119.jpg",
+    "model": "dinomaly",
+    "areas": [
+      72,
+      33,
+      35
+    ],
+    "window_xyxy": [
+      144,
+      131,
+      168,
+      174
+    ],
+    "gt05_only_vs_nearest": 2,
+    "nearest_only_vs_gt05": 4,
+    "top655_hits_by_policy": {
+      "dinomaly": [
+        0,
+        0,
+        0
+      ],
+      "inp": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "sample_id": "toy_brick/NG/QS/S0092/toy_brick_0092_NG_QS_C2_20230917150512.jpg",
+    "model": "dinomaly",
+    "areas": [
+      184,
+      137,
+      137
+    ],
+    "window_xyxy": [
+      87,
+      8,
+      214,
+      97
+    ],
+    "gt05_only_vs_nearest": 4,
+    "nearest_only_vs_gt05": 4,
+    "top655_hits_by_policy": {
+      "dinomaly": [
+        18,
+        11,
+        10
+      ],
+      "inp": [
+        0,
+        0,
+        0
+      ]
+    }
+  }
+]

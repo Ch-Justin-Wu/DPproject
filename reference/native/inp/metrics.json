@@ -1,0 +1,299 @@
+{
+  "config_sha256": "2c8514b5278a7088164518a5f27d86a7a77cb51cbf2dce6b171704d9d5b935b7",
+  "weights_sha256": "301d0afc6b8241a01b8f5e3b0ae5e162e5c76bec062a64e2797d640b47ffd57b",
+  "protocol": {
+    "evaluator": "official repo + adeval 1.1.0",
+    "resize_mask": 256,
+    "gt_binarization": "> 0.5 after resize",
+    "gaussian_size": 5,
+    "gaussian_sigma": 4,
+    "top_pixel_ratio": 0.01,
+    "adeval_nstrips": 200,
+    "macro_average": "per-class",
+    "f1_max": "oracle on fixed test scores"
+  },
+  "completed_at": "2026-11-20T08:13:32+08:00",
+  "units": "fraction_0_to_1",
+  "per_class": {
+    "audiojack": {
+      "image_auroc": 0.8803482422478055,
+      "image_ap": 0.8349147664695719,
+      "image_f1_oracle": 0.729818731117743,
+      "pixel_auroc": 0.9934297334812212,
+      "pixel_ap": 0.4528725800668112,
+      "pixel_f1_oracle": 0.5150368779915195,
+      "pixel_aupro": 0.9370139689752718
+    },
+    "bottle_cap": {
+      "image_auroc": 0.8872680373929669,
+      "image_ap": 0.8521308260539786,
+      "image_f1_oracle": 0.8046935625894922,
+      "pixel_auroc": 0.997293542510271,
+      "pixel_ap": 0.28697693824065296,
+      "pixel_f1_oracle": 0.363033871319218,
+      "pixel_aupro": 0.9797718336330349
+    },
+    "button_battery": {
+      "image_auroc": 0.8547222064662507,
+      "image_ap": 0.8777164110604665,
+      "image_f1_oracle": 0.816480842758108,
+      "pixel_auroc": 0.9912486965670694,
+      "pixel_ap": 0.36643693740072486,
+      "pixel_f1_oracle": 0.5416984059702994,
+      "pixel_aupro": 0.9300487471324791
+    },
+    "end_cap": {
+      "image_auroc": 0.8709075227079783,
+      "image_ap": 0.8737797549080645,
+      "image_f1_oracle": 0.8373658245162076,
+      "pixel_auroc": 0.9925300376428561,
+      "pixel_ap": 0.2246693085799783,
+      "pixel_f1_oracle": 0.29177904209128325,
+      "pixel_aupro": 0.9675448981664263
+    },
+    "eraser": {
+      "image_auroc": 0.9150107549789022,
+      "image_ap": 0.890938109531094,
+      "image_f1_oracle": 0.7993196778986565,
+      "pixel_auroc": 0.9965629411022491,
+      "pixel_ap": 0.38357233406004854,
+      "pixel_f1_oracle": 0.42041463465736895,
+      "pixel_aupro": 0.9711149849070072
+    },
+    "fire_hood": {
+      "image_auroc": 0.8536865625956535,
+      "image_ap": 0.7771222822079671,
+      "image_f1_oracle": 0.7112797018741019,
+      "pixel_auroc": 0.9956650072070762,
+      "pixel_ap": 0.404846415672774,
+      "pixel_f1_oracle": 0.44263050362728207,
+      "pixel_aupro": 0.9311626736092493
+    },
+    "mint": {
+      "image_auroc": 0.7560449845671726,
+      "image_ap": 0.7516946837516898,
+      "image_f1_oracle": 0.6851851366811342,
+      "pixel_auroc": 0.9800992394865867,
+      "pixel_ap": 0.23931183242521556,
+      "pixel_f1_oracle": 0.34241113242855487,
+      "pixel_aupro": 0.8120334957064668
+    },
+    "mounts": {
+      "image_auroc": 0.898373058227965,
+      "image_ap": 0.8267635130803995,
+      "image_f1_oracle": 0.7734806138326163,
+      "pixel_auroc": 0.9953004411346147,
+      "pixel_ap": 0.36941647783831455,
+      "pixel_f1_oracle": 0.42761195920409983,
+      "pixel_aupro": 0.9668578459784257
+    },
+    "pcb": {
+      "image_auroc": 0.9341258179590257,
+      "image_ap": 0.961034475076822,
+      "image_f1_oracle": 0.8828469880265783,
+      "pixel_auroc": 0.9946229087261138,
+      "pixel_ap": 0.5199832408052046,
+      "pixel_f1_oracle": 0.535094058689863,
+      "pixel_aupro": 0.9661310948119058
+    },
+    "phone_battery": {
+      "image_auroc": 0.9330538594470046,
+      "image_ap": 0.9170819906622711,
+      "image_f1_oracle": 0.8263253614883124,
+      "pixel_auroc": 0.9978588638235711,
+      "pixel_ap": 0.6415401161953519,
+      "pixel_f1_oracle": 0.5775685327426063,
+      "pixel_aupro": 0.9749151520610605
+    },
+    "plastic_nut": {
+      "image_auroc": 0.9056811209981146,
+      "image_ap": 0.8442201146085432,
+      "image_f1_oracle": 0.7745019420344471,
+      "pixel_auroc": 0.9979809248650598,
+      "pixel_ap": 0.39026555585452316,
+      "pixel_f1_oracle": 0.4257081652927143,
+      "pixel_aupro": 0.9835703480713774
+    },
+    "plastic_plug": {
+      "image_auroc": 0.8976511965194333,
+      "image_ap": 0.8631884634587429,
+      "image_f1_oracle": 0.7676102201311185,
+      "pixel_auroc": 0.9947218057922228,
+      "pixel_ap": 0.2739759951920728,
+      "pixel_f1_oracle": 0.33481568946511236,
+      "pixel_aupro": 0.9614221580225467
+    },
+    "porcelain_doll": {
+      "image_auroc": 0.876814634951319,
+      "image_ap": 0.7930885493066645,
+      "image_f1_oracle": 0.7138598607913629,
+      "pixel_auroc": 0.9948039473477275,
+      "pixel_ap": 0.3090296030405266,
+      "pixel_f1_oracle": 0.3840382200831287,
+      "pixel_aupro": 0.966768953996202
+    },
+    "regulator": {
+      "image_auroc": 0.8197774441107775,
+      "image_ap": 0.7273638008638423,
+      "image_f1_oracle": 0.6142856643265346,
+      "pixel_auroc": 0.9951333398654078,
+      "pixel_ap": 0.39384181258219775,
+      "pixel_f1_oracle": 0.4596613554022724,
+      "pixel_aupro": 0.9555197539938924
+    },
+    "rolled_strip_base": {
+      "image_auroc": 0.9910538366336633,
+      "image_ap": 0.9955545709545728,
+      "image_f1_oracle": 0.9700433082983225,
+      "pixel_auroc": 0.9976049845970505,
+      "pixel_ap": 0.38340590218929493,
+      "pixel_f1_oracle": 0.4432050223634739,
+      "pixel_aupro": 0.9875693454683767
+    },
+    "sim_card_set": {
+      "image_auroc": 0.9635807643299183,
+      "image_ap": 0.9673059146031586,
+      "image_f1_oracle": 0.8981059197945495,
+      "pixel_auroc": 0.9947721650000231,
+      "pixel_ap": 0.5501550947220623,
+      "pixel_f1_oracle": 0.5485477534095482,
+      "pixel_aupro": 0.9334448970909395
+    },
+    "switch": {
+      "image_auroc": 0.9774402616392441,
+      "image_ap": 0.982009175426943,
+      "image_f1_oracle": 0.9313130813156337,
+      "pixel_auroc": 0.9748675678546499,
+      "pixel_ap": 0.6005526296986572,
+      "pixel_f1_oracle": 0.5975633215702137,
+      "pixel_aupro": 0.9631808202559891
+    },
+    "tape": {
+      "image_auroc": 0.973771780792969,
+      "image_ap": 0.9599861525204846,
+      "image_f1_oracle": 0.8986394057991837,
+      "pixel_auroc": 0.9983568104713246,
+      "pixel_ap": 0.5443648562484773,
+      "pixel_f1_oracle": 0.5565464695280791,
+      "pixel_aupro": 0.9873671376990967
+    },
+    "terminalblock": {
+      "image_auroc": 0.9671861401813165,
+      "image_ap": 0.9736302065776888,
+      "image_f1_oracle": 0.9047503720416975,
+      "pixel_auroc": 0.9979652094171246,
+      "pixel_ap": 0.4563524682623703,
+      "pixel_f1_oracle": 0.4694167240258407,
+      "pixel_aupro": 0.990333085501161
+    },
+    "toothbrush": {
+      "image_auroc": 0.8980818280087051,
+      "image_ap": 0.9138334776575601,
+      "image_f1_oracle": 0.8306523186303248,
+      "pixel_auroc": 0.9683435107482762,
+      "pixel_ap": 0.3193048339728406,
+      "pixel_f1_oracle": 0.3997128712034089,
+      "pixel_aupro": 0.8934811943771347
+    },
+    "toy": {
+      "image_auroc": 0.8666555752416346,
+      "image_ap": 0.8956272835555914,
+      "image_f1_oracle": 0.8332601519191702,
+      "pixel_auroc": 0.9479625129915092,
+      "pixel_ap": 0.21587806090932563,
+      "pixel_f1_oracle": 0.32271284208844825,
+      "pixel_aupro": 0.9041164091290756
+    },
+    "toy_brick": {
+      "image_auroc": 0.7300021798530291,
+      "image_ap": 0.6638934985091209,
+      "image_f1_oracle": 0.6380975500826456,
+      "pixel_auroc": 0.9734269297963869,
+      "pixel_ap": 0.3079545293675463,
+      "pixel_f1_oracle": 0.3645639878641937,
+      "pixel_aupro": 0.7672743632087858
+    },
+    "transistor1": {
+      "image_auroc": 0.9763513922701453,
+      "image_ap": 0.9832520264159773,
+      "image_f1_oracle": 0.9357711642550428,
+      "pixel_auroc": 0.9960795305252244,
+      "pixel_ap": 0.5250279356419135,
+      "pixel_f1_oracle": 0.5249264332210711,
+      "pixel_aupro": 0.9802642278109192
+    },
+    "usb": {
+      "image_auroc": 0.9364848262745586,
+      "image_ap": 0.928972330468371,
+      "image_f1_oracle": 0.8531506350071862,
+      "pixel_auroc": 0.9938382245934673,
+      "pixel_ap": 0.416066487475232,
+      "pixel_f1_oracle": 0.46096992267443687,
+      "pixel_aupro": 0.9800112622235695
+    },
+    "usb_adaptor": {
+      "image_auroc": 0.835107259334233,
+      "image_ap": 0.7583679150356268,
+      "image_f1_oracle": 0.7148687553111407,
+      "pixel_auroc": 0.9933385079151569,
+      "pixel_ap": 0.23284396711551653,
+      "pixel_f1_oracle": 0.30766199019387624,
+      "pixel_aupro": 0.9475853678474963
+    },
+    "u_block": {
+      "image_auroc": 0.9152556411671173,
+      "image_ap": 0.8675077725902188,
+      "image_f1_oracle": 0.7702810745289946,
+      "pixel_auroc": 0.9968621019109645,
+      "pixel_ap": 0.4504060141347148,
+      "pixel_f1_oracle": 0.4892013969814956,
+      "pixel_aupro": 0.9710942614848506
+    },
+    "vcpill": {
+      "image_auroc": 0.9246219969469269,
+      "image_ap": 0.917233309873158,
+      "image_f1_oracle": 0.828047871135767,
+      "pixel_auroc": 0.9934337534615022,
+      "pixel_ap": 0.6841548370467125,
+      "pixel_f1_oracle": 0.669509546712362,
+      "pixel_aupro": 0.9325904832869594
+    },
+    "wooden_beads": {
+      "image_auroc": 0.8911185614920825,
+      "image_ap": 0.8814201295225393,
+      "image_f1_oracle": 0.7949105831620736,
+      "pixel_auroc": 0.9936751996142182,
+      "pixel_ap": 0.5033045781538612,
+      "pixel_f1_oracle": 0.5267650822851254,
+      "pixel_aupro": 0.9149143588080599
+    },
+    "woodstick": {
+      "image_auroc": 0.8370108351108699,
+      "image_ap": 0.721389970477134,
+      "image_f1_oracle": 0.6571674804939245,
+      "pixel_auroc": 0.9920950594746503,
+      "pixel_ap": 0.5239490336141885,
+      "pixel_f1_oracle": 0.5249623395157745,
+      "pixel_aupro": 0.907158686348479
+    },
+    "zipper": {
+      "image_auroc": 0.9904903393275486,
+      "image_ap": 0.9945657200590281,
+      "image_f1_oracle": 0.9629152769024883,
+      "pixel_auroc": 0.9936400520904545,
+      "pixel_ap": 0.6745932497196815,
+      "pixel_f1_oracle": 0.6609758844070808,
+      "pixel_aupro": 0.9759269459169995
+    }
+  },
+  "macro_mean": {
+    "image_auroc": 0.898589288725811,
+    "image_ap": 0.8731862398429099,
+    "image_f1_oracle": 0.8053009692248188,
+    "pixel_auroc": 0.9907837850004678,
+    "pixel_ap": 0.421501787540893,
+    "pixel_f1_oracle": 0.4642914679003251,
+    "pixel_aupro": 0.944672958517441
+  },
+  "f1_threshold": "test-set maximum, oracle; not deployment threshold"
+}

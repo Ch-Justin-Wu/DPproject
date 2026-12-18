@@ -1,0 +1,31 @@
+{
+  "dinomaly": {
+    "python": "3.8.12 (default, Oct 12 2021, 13:49:34) \n[GCC 7.5.0]",
+    "packages": {
+      "numpy": "1.18.4",
+      "scipy": "1.4.1",
+      "torch": "1.12.0+cu113",
+      "torchvision": "0.13.0+cu113",
+      "Pillow": "9.0.1",
+      "scikit-learn": "0.22.2.post1",
+      "matplotlib": "3.2.1",
+      "timm": "0.9.12"
+    },
+    "commit": "1f252be03a918789b19848f0ca37166e7c28dada"
+  },
+  "inp": {
+    "python": "3.8.12 (default, Oct 12 2021, 13:49:34) \n[GCC 7.5.0]",
+    "packages": {
+      "numpy": "1.19.0",
+      "scipy": "1.4.1",
+      "torch": "2.0.0+cu118",
+      "torchvision": "0.15.1+cu118",
+      "Pillow": "9.0.1",
+      "scikit-learn": "0.22.2.post1",
+      "matplotlib": "3.2.1",
+      "timm": "0.9.12",
+      "adeval": "1.1.0"
+    },
+    "commit": "17d265381d9b323a2ef6e05aab0665a85edebe84"
+  }
+}

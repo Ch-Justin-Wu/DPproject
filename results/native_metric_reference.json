@@ -1,0 +1,185 @@
+{
+  "units": "fraction 0–1",
+  "historical_full_set": {
+    "dinomaly": {
+      "source": "/ssd/wjt/Dinomaly/runs/dinomaly__real-iad-u__d2rvitb14-ed12-eu10-dd8-w768-bh3072-dh3072-amgelu__c392-b16-lr2e-3-t50k__s1__c1c16349e76__20261110t212817p0800-racc85d57/log.txt",
+      "source_sha256": "b5edba360d7d5267d27f1254c3cb0b95649bae2ff1474be2d65d05c5f3ddf4fc",
+      "values": {
+        "toy": {
+          "value": 0.2193,
+          "archived_literal": "0.2193",
+          "line": 524
+        },
+        "toy_brick": {
+          "value": 0.2894,
+          "archived_literal": "0.2894",
+          "line": 525
+        }
+      },
+      "native_mask": "nonzero",
+      "precision": "four decimal places in the 0–1 log",
+      "caller": "/ssd/wjt/Dinomaly/runs/dinomaly__real-iad-u__d2rvitb14-ed12-eu10-dd8-w768-bh3072-dh3072-amgelu__c392-b16-lr2e-3-t50k__s1__c1c16349e76__20261110t212817p0800-racc85d57/dinomaly_realiad_uni_single.py:192,204",
+      "evaluator": "/ssd/wjt/Dinomaly/code/utils.py:347-409 @ 1f252be03a918789b19848f0ca37166e7c28dada",
+      "rule": "Concatenate each category's float anomaly maps and bool masks, flatten across images and pixels, then sklearn.metrics.average_precision_score. No display normalization.",
+      "comparable_to_study_exact_ap": true,
+      "checkpoint": "/ssd/wjt/Dinomaly/runs/dinomaly__real-iad-u__d2rvitb14-ed12-eu10-dd8-w768-bh3072-dh3072-amgelu__c392-b16-lr2e-3-t50k__s1__c1c16349e76__20261110t212817p0800-racc85d57/model.pth",
+      "stage": "step 50,000",
+      "commit": "1f252be03a918789b19848f0ca37166e7c28dada",
+      "checkpoint_sha256": "faa500a438eea8f909324accfc4dfca1734326a6fbf3c128e037f513bb48dbfe"
+    },
+    "inp": {
+      "source": "/ssd/wjt/INP-Former-repro/runs/inp-former__real-iad-u-no__d2rvitb14-inp6-ed12-eu10-dd8-w768-bh3072-dh3072-amgelu__c392-b16-lr1e-3-ep200__s1__ckpt1ep__c2c8514b527__20261116t134810p0800-r3d285d11/evaluation/per_class.csv",
+      "source_sha256": "ee6be65bc6f4fd0d289b6deedbabfb68083928cef0de34a660417ab5a71454fa",
+      "metadata": "/ssd/wjt/INP-Former-repro/runs/inp-former__real-iad-u-no__d2rvitb14-inp6-ed12-eu10-dd8-w768-bh3072-dh3072-amgelu__c392-b16-lr1e-3-ep200__s1__ckpt1ep__c2c8514b527__20261116t134810p0800-r3d285d11/evaluation/metrics.json",
+      "metadata_sha256": "0af6b2a540e26ee7a3f9cb0d056d9854fff248ec5c4790deedf99de765c98339",
+      "values": {
+        "toy": {
+          "value": 0.21587806090932563,
+          "archived_literal": "0.21587806090932563"
+        },
+        "toy_brick": {
+          "value": 0.3079545293675463,
+          "archived_literal": "0.3079545293675463"
+        }
+      },
+      "native_mask": "gt05",
+      "precision": "original CSV decimal serialization of Python float (0–1); preserved verbatim",
+      "caller": "/ssd/wjt/INP-Former-repro/runs/inp-former__real-iad-u-no__d2rvitb14-inp6-ed12-eu10-dd8-w768-bh3072-dh3072-amgelu__c392-b16-lr1e-3-ep200__s1__ckpt1ep__c2c8514b527__20261116t134810p0800-r3d285d11/inp_realiad_resume.py:91-110",
+      "evaluator": "/ssd/wjt/INP-Former/utils.py:24-57,224-262 @ 17d265381d9b323a2ef6e05aab0665a85edebe84",
+      "protocol": {
+        "evaluator": "official repo + adeval 1.1.0",
+        "resize_mask": 256,
+        "gt_binarization": "> 0.5 after resize",
+        "gaussian_size": 5,
+        "gaussian_sigma": 4,
+        "top_pixel_ratio": 0.01,
+        "adeval_nstrips": 200,
+        "macro_average": "per-class",
+        "f1_max": "oracle on fixed test scores"
+      },
+      "rule": "Class-wide raw float map minimum and maximum. adeval.EvalAccumulatorCuda with nstrips=200 uses equal-width bins and returns p_aupr by trapezoidal PR integration. No display normalization.",
+      "comparable_to_study_exact_ap": false,
+      "checkpoint": "/ssd/wjt/INP-Former-repro/runs/inp-former__real-iad-u-no__d2rvitb14-inp6-ed12-eu10-dd8-w768-bh3072-dh3072-amgelu__c392-b16-lr1e-3-ep200__s1__ckpt1ep__c2c8514b527__20261116t134810p0800-r3d285d11/checkpoint_dataset=Real-IAD_Encoder=dinov2reg_vit_base_14_Resize=448_Crop=392_INP_num=6/model.pth",
+      "stage": "epoch 200",
+      "commit": "17d265381d9b323a2ef6e05aab0665a85edebe84",
+      "checkpoint_sha256": "301d0afc6b8241a01b8f5e3b0ae5e162e5c76bec062a64e2797d640b47ffd57b"
+    }
+  },
+  "sample_diagnostic": {
+    "dinomaly/toy": {
+      "native_mask": "nonzero",
+      "sample_ids": [
+        "toy/NG/ZW/S0033/toy_0033_NG_ZW_C5_20230927184646.jpg",
+        "toy/NG/HS/S0015/toy_0015_NG_HS_C4_20230928092119.jpg",
+        "toy/NG/QS/S0004/toy_0004_NG_QS_C3_20230927165319.jpg",
+        "toy/NG/QS/S0072/toy_0072_NG_QS_C1_20230927172516.jpg",
+        "toy/NG/QS/S0108/toy_0108_NG_QS_C4_20230927173815.jpg",
+        "toy/NG/QS/S0033/toy_0033_NG_QS_C2_20230927171027.jpg",
+        "toy/NG/ZW/S0005/toy_0005_NG_ZW_C3_20230927184049.jpg",
+        "toy/NG/ZW/S0005/toy_0005_NG_ZW_C4_20230927184049.jpg"
+      ],
+      "size": 8,
+      "positive_pixels": 2736,
+      "input": "reference/data/dinomaly/toy/panels.npz",
+      "input_sha256": "c8da2cdde2a7b2713e38f0ed3ce2245d8fefde322220268c9a8358641305b060",
+      "map_min": 0.003437165869399905,
+      "map_max": 0.3291560709476471,
+      "sklearn_exact_ap": 0.5404446972405769,
+      "adeval_cpu_200bin_p_aupr": 0.5400362083254499,
+      "binned_minus_exact": -0.00040848891512701435
+    },
+    "dinomaly/toy_brick": {
+      "native_mask": "nonzero",
+      "sample_ids": [
+        "toy_brick/NG/ZW/S0063/toy_brick_0063_NG_ZW_C1_20230917153619.jpg",
+        "toy_brick/NG/ZW/S0065/toy_brick_0065_NG_ZW_C2_20230917153649.jpg",
+        "toy_brick/NG/AK/S0029/toy_brick_0029_NG_AK_C2_20230917142806.jpg",
+        "toy_brick/NG/QS/S0092/toy_brick_0092_NG_QS_C2_20230917150512.jpg",
+        "toy_brick/NG/QS/S0111/toy_brick_0111_NG_QS_C1_20230917151016.jpg",
+        "toy_brick/OK/S0080/toy_brick_0080_OK_C4_20230917093538.jpg",
+        "toy_brick/NG/QS/S0031/toy_brick_0031_NG_QS_C1_20230917145602.jpg",
+        "toy_brick/NG/QS/S0031/toy_brick_0031_NG_QS_C2_20230917145602.jpg"
+      ],
+      "size": 8,
+      "positive_pixels": 6075,
+      "input": "reference/data/dinomaly/toy_brick/panels.npz",
+      "input_sha256": "bba39731e6ff127da1daac8ace0996e76950b08618e84c2ab4a2143b1d4ec925",
+      "map_min": 0.0082640890032053,
+      "map_max": 0.2930932939052582,
+      "sklearn_exact_ap": 0.5549830964859297,
+      "adeval_cpu_200bin_p_aupr": 0.5547671972636776,
+      "binned_minus_exact": -0.00021589922225206948
+    },
+    "inp/toy": {
+      "native_mask": "gt05",
+      "sample_ids": [
+        "toy/NG/ZW/S0033/toy_0033_NG_ZW_C5_20230927184646.jpg",
+        "toy/NG/HS/S0015/toy_0015_NG_HS_C4_20230928092119.jpg",
+        "toy/NG/QS/S0004/toy_0004_NG_QS_C3_20230927165319.jpg",
+        "toy/NG/QS/S0072/toy_0072_NG_QS_C1_20230927172516.jpg",
+        "toy/NG/QS/S0108/toy_0108_NG_QS_C4_20230927173815.jpg",
+        "toy/NG/QS/S0033/toy_0033_NG_QS_C2_20230927171027.jpg",
+        "toy/NG/ZW/S0005/toy_0005_NG_ZW_C3_20230927184049.jpg",
+        "toy/NG/ZW/S0005/toy_0005_NG_ZW_C4_20230927184049.jpg"
+      ],
+      "size": 8,
+      "positive_pixels": 2343,
+      "input": "reference/data/inp/toy/panels.npz",
+      "input_sha256": "645b8284e87ed5a2bc3e30ba163d4b297c3832d4fdd613a3b4f9a74948786ece",
+      "map_min": 0.0050788638181984425,
+      "map_max": 0.35427823662757874,
+      "sklearn_exact_ap": 0.49101129552682893,
+      "adeval_cpu_200bin_p_aupr": 0.4907788527232167,
+      "binned_minus_exact": -0.00023244280361223169
+    },
+    "inp/toy_brick": {
+      "native_mask": "gt05",
+      "sample_ids": [
+        "toy_brick/NG/ZW/S0063/toy_brick_0063_NG_ZW_C1_20230917153619.jpg",
+        "toy_brick/NG/ZW/S0065/toy_brick_0065_NG_ZW_C2_20230917153649.jpg",
+        "toy_brick/NG/AK/S0029/toy_brick_0029_NG_AK_C2_20230917142806.jpg",
+        "toy_brick/NG/QS/S0092/toy_brick_0092_NG_QS_C2_20230917150512.jpg",
+        "toy_brick/NG/QS/S0111/toy_brick_0111_NG_QS_C1_20230917151016.jpg",
+        "toy_brick/OK/S0080/toy_brick_0080_OK_C4_20230917093538.jpg",
+        "toy_brick/NG/QS/S0031/toy_brick_0031_NG_QS_C1_20230917145602.jpg",
+        "toy_brick/NG/QS/S0031/toy_brick_0031_NG_QS_C2_20230917145602.jpg"
+      ],
+      "size": 8,
+      "positive_pixels": 5483,
+      "input": "reference/data/inp/toy_brick/panels.npz",
+      "input_sha256": "9b8f808eebd380ccaa3338af692cbbf9bfac7298ec68b5d13c3679cecc8abdfa",
+      "map_min": 0.008754896931350231,
+      "map_max": 0.3134804368019104,
+      "sklearn_exact_ap": 0.6117563650845947,
+      "adeval_cpu_200bin_p_aupr": 0.6115749292758784,
+      "binned_minus_exact": -0.0001814358087163237
+    }
+  },
+  "bounds": "Computed within each model/category sample subset; historical full-set values use the entire category.",
+  "sample_scope": "Same 8 selected test IDs per category, 16 unique test images total; each model contributes a prediction for each image.",
+  "diagnostic_method": "scikit-learn exact AP and public adeval.EvalAccumulator (CPU, nstrips=200) p_aupr on identical cached float maps and native masks. Component weights only affect PRO. CPU package histogram edge assignment differs from the CUDA backend, including at the exact upper bound. These diagnostic AUPR values are not historical CUDA results.",
+  "software": {
+    "adeval": "1.1.0",
+    "numpy": "1.19.0",
+    "sklearn": "0.22.2.post1",
+    "torch": "2.0.0+cu118",
+    "adeval_files": {
+      "iterative.py": {
+        "path": "/ssd/wjt/INP-Former-repro/env/lib/python3.8/site-packages/adeval/iterative.py",
+        "sha256": "5374cf03b63bb90d03b97424b6ab6bb8988ca9d3e1b37c10ca83eb758531f060"
+      },
+      "iterative_cuda.py": {
+        "path": "/ssd/wjt/INP-Former-repro/env/lib/python3.8/site-packages/adeval/iterative_cuda.py",
+        "sha256": "f28bb1d579efa6c6cf6ca4ef71eb272b115fb130b122b5b594ff9c82c0f2e898"
+      },
+      "mem_effic.py": {
+        "path": "/ssd/wjt/INP-Former-repro/env/lib/python3.8/site-packages/adeval/mem_effic.py",
+        "sha256": "4bd0db96f6feec1a5b166e0101e56c955e13aae08875dc3b352515bde82a5b0c"
+      },
+      "cuda_mem_effic.py": {
+        "path": "/ssd/wjt/INP-Former-repro/env/lib/python3.8/site-packages/adeval/cuda_mem_effic.py",
+        "sha256": "e3856c8396b8db65856eef98a03eef484b1ad69ba5058b2fe3d78dd558b96c70"
+      }
+    }
+  }
+}
